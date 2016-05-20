@@ -1,6 +1,3 @@
-###Options
-
-
 * [Default options](#default-options)
 * [Options overriding](#options-overriding)
 
