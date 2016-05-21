@@ -59,8 +59,8 @@ Initialize directive with you own options scope:
         width: 960,
         draggable: true,
         coords: {
-            longitude: 24.0297,
-            latitude: 49.8393
+            longitude: 13.338931,
+            latitude: 52.508249
         }
     };
 ```
