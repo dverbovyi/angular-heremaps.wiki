@@ -47,3 +47,24 @@ Only works with [events](#events) params
     @prop {Object} coords - map initialization geo coordinates
     @prop {Number} coords.latitude - geo latitude
     @prop {Number} coords.longitude - geo longitude
+
+####Options Overriding
+
+Initialize directive with you own options scope:
+
+```javascript
+
+    $scope.mapOptions = {
+        height: 640,
+        width: 960,
+        draggable: true,
+        coords: {
+            longitude: 24.0297,
+            latitude: 49.8393
+        }
+    };
+```
+
+```html
+    <div heremaps options="mapOptions"></div>
+```
