@@ -1,6 +1,6 @@
 ### Map-ready event
 
-To subscribe on `map-ready` event initialize an attribute with scope callback function
+Use `map-ready` callback to get object with public API.
 
 ```javascript
     @param {Object} map_public - directive object with public API
