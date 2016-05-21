@@ -36,7 +36,7 @@ Map zoom value is inversely proportional to scale
 
     @prop {Boolean} draggable - specifies is the map can be draggable or not
 
-Only works with [events](https://github.com/dverbovyi/angular-heremaps/wiki/Modules#events) params
+Only works with [events](https://github.com/dverbovyi/angular-heremaps/wiki/Modules#events) attribute
 
 ***
 
