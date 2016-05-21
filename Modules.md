@@ -25,8 +25,11 @@ The result of example below will set controls position relatively the bottom-rig
 ```
 
 ### Events
-To enable Here Maps event system the attribute 'events' should be added:
+To enable Here Maps event system the attribute 'events' should be added.
 
 ```html
     <div heremaps options="mapOptions" controls="bottom-right" events></div>
 ```
+To enable dragging map, the option 'draggable' should be equal 'true' in [options](https://github.com/dverbovyi/angular-heremaps/wiki/Options#options-overriding)
+
+
