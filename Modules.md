@@ -18,7 +18,7 @@ The result will be next:
 ####Managing controls position
 Here are supported further values for setting alignment relatively top-left corner of map: `top-left`, `top-right`, `bottom-left` and `bottom-right`.
 
-The result of example below will set controls position relatively the bottom-right corner:
+The result of example below will set controls position in the bottom-right corner:
 
 ```html
     <div heremaps options="mapOptions" controls="bottom-right"></div>
