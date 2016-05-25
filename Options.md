@@ -20,7 +20,7 @@
     @prop {Number} height - height of map DOM node
     @prop {Number} width - width of map DOM node
 
-By default map's height and width are getting from parent node sizes. If they are not specified map will initialize with default ones.
+Map height and width are inherited from parent node sizes. If parent node sizes are not specified, the map will initialize with default ones.
 
 ***
 
@@ -30,17 +30,17 @@ Map zoom value is inversely proportional to scale
 
 ***
 
-    @prop {Number} maxZoom - map zoom value for initialized map without longitude and latitude value or zero equal
+    @prop {Number} maxZoom - map zoom value for initialized map if longitude and latitude are not specified or equal zero
 
 ***
 
-    @prop {Boolean} draggable - specifies is the map can be draggable or not
+    @prop {Boolean} draggable - defines if the map can be draggable or not
 
 Only works in pair with [events](https://github.com/dverbovyi/angular-heremaps/wiki/Modules#events) attribute
 
 ***
 
-    @prop {Boolean} resize - resize map if window size has been changed
+    @prop {Boolean} resize - resizes map if window size changes
 
 ***
 
@@ -48,9 +48,9 @@ Only works in pair with [events](https://github.com/dverbovyi/angular-heremaps/w
     @prop {Number} coords.latitude - geo latitude
     @prop {Number} coords.longitude - geo longitude
 
-####Options Overriding
+####Options overriding
 
-Initialize directive with you own options scope:
+Initialize the directive with your own options scope:
 
 ```javascript
 
