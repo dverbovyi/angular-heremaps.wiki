@@ -1,6 +1,6 @@
 ### Map-ready event
 
-Use `map-ready` callback to get object with public API.
+Use the `map-ready` callback to get object with public API.
 
 ```javascript
     @param {Object} map_public - directive object with public API
@@ -27,7 +27,7 @@ The API available from argument object of map-ready callback.
         lng: 13.33893
     })
 ```
-Navigate to specific place, setting it to the map center.
+Navigate to a specific place, setting it to the map center.
 
 ***
 
@@ -38,7 +38,7 @@ Navigate to specific place, setting it to the map center.
 Set map zoom value
 
 ***
-Also, you can get directly all Here Maps instances and additional customize they according your requirements using official [Here Maps documentation](https://developer.here.com/javascript-apis/documentation/v3/maps/topics/user-guide.html)
+Also, you can directly get all Here Maps instances and additionally customize them according to your requirements using official [Here Maps documentation](https://developer.here.com/javascript-apis/documentation/v3/maps/topics/user-guide.html)
 ```javascript
     map_public.getPlatform()
 ```
