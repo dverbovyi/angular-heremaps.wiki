@@ -1,16 +1,16 @@
 * [Default markers](#add-default-markers)
 * [Custom markers](#add-custom-markers)
 
-#### Add Default Markers
+#### Add default markers
 
-An example below demonstrates how to add markers with default Here Maps icon:
+An example below demonstrates how to add markers with the default Here Maps icon:
 
     @prop {Object} pos - marker geo position
     @prop {Number|String} pos.lat - marker geo latitude
     @prop {Number|String} pos.lng - marker geo longitude
     @prop {Boolean} draggable - allow marker dragging.
     
-Marker dragging works only with [events](https://github.com/dverbovyi/angular-heremaps/wiki/Modules#events) attribute.
+Marker dragging works only with the [events](https://github.com/dverbovyi/angular-heremaps/wiki/Modules#events) attribute.
 ```javascript
     $scope.markers = [
         { pos: { lat: 52.508249, lng: 13.338931 }, draggable: true },
@@ -28,9 +28,9 @@ Marker dragging works only with [events](https://github.com/dverbovyi/angular-he
     </div>
 ```
 
-#### Add Custom Markers
+#### Add custom markers
 
-Supported markers types `SVG` and `DOM`.
+Supported marker types are `SVG` and `DOM`.
 
 ```javascript
     $scope.markers = [
