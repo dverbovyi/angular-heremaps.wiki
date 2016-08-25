@@ -50,5 +50,3 @@ Supported marker types are `SVG` and `DOM`.
         }
     ]
 ```
-
-**DOM markers aren't draggable**
