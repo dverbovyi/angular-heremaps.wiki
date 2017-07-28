@@ -37,6 +37,8 @@ Navigate to a specific place, setting it to the map center.
 
 Set map zoom value
 
+*** 
+
 #### Rest available API methods
 Docs in progress. Use code for signatures examples https://github.com/dverbovyi/angular-heremaps/blob/master/src/heremaps.directive.js#L165
 
@@ -56,6 +58,7 @@ Docs in progress. Use code for signatures examples https://github.com/dverbovyi/
 - updateMarkers
 
 ***
+
 Also, you can directly get all Here Maps instances and additionally customize them according to your requirements using official [Here Maps documentation](https://developer.here.com/javascript-apis/documentation/v3/maps/topics/user-guide.html)
 ```javascript
     map_public.getPlatform()
