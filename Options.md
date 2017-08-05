@@ -1,7 +1,7 @@
 * [Default options](#default-options)
 * [Options overriding](#options-overriding)
 
-####Default options
+#### Default options
 
 ```javascript
         height: 480,
@@ -48,7 +48,7 @@ Only works in pair with [events](https://github.com/dverbovyi/angular-heremaps/w
     @prop {Number} coords.latitude - geo latitude
     @prop {Number} coords.longitude - geo longitude
 
-####Options overriding
+#### Options overriding
 
 Initialize the directive with your own options scope:
 
