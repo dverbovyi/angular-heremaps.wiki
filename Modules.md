@@ -1,4 +1,4 @@
-###Here Maps modules
+### HereMaps modules
 
 * [Controls](#controls)
 * [Events](#events)
@@ -15,7 +15,7 @@ Result:
 
 ![Maps with default controls](https://developer.here.com/javascript-apis/documentation/v3/maps/graphics/map-controls-default.png)
 
-####Managing controls position
+#### Managing controls position
 Supported values for aligning controls in relation to map corners are: `top-left`, `top-right`, `bottom-left` and `bottom-right`.
 
 The result of the example below will position controls in the bottom-right corner:
