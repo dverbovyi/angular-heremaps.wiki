@@ -30,7 +30,8 @@ Marker dragging works only with the [events](https://github.com/dverbovyi/angula
 
 #### Add custom markers
 
-Supported marker types are `SVG` and `DOM`.
+Supported marker types are `SVG` and `DOM`. 
+In the _markup_ property, we can specify markup directly or path to the file.
 
 ```javascript
     $scope.markers = [
