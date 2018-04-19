@@ -1,6 +1,4 @@
-# Config provider 
-
-### default values example:
+### Config provider default values example:
 
 `HereMapsConfigProvider.setOptions({
 
