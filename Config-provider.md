@@ -1,19 +1,20 @@
 ### Config provider default values example:
 
-`HereMapsConfigProvider.setOptions({
-
-                'app_id': 'your_app_id_here', // required
-                'app_code': 'your_app_code_here', // required
-                'apiVersion:' : '3.0',
-                'useHTTPS': true,
-                'useCIT': true,
-                'mapTileConfig': {
-                    scheme: 'normal.day', 
-                    size: 256, 
-                    format: 'png8',
-                    metadataQueryParams: {}
-                }
-});`
+```
+HereMapsConfigProvider.setOptions({
+    app_id: 'your_app_id_here', // required
+    app_code: 'your_app_code_here', // required
+    apiVersion: '3.0',
+    useHTTPS: true,
+    useCIT: true,
+    mapTileConfig: {
+         scheme: 'normal.day', 
+         size: 256, 
+         format: 'png8',
+         metadataQueryParams: {}
+    }
+});
+```
 
 Params _app_id_ and _app_code_ are required, other are optional.
 
