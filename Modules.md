@@ -28,7 +28,22 @@ The result of the example below will position controls in the bottom-right corne
 To enable Here Maps event system, the 'events' attribute should be added.
 
 ```html
-    <div heremaps options="mapOptions" controls="bottom-right" events></div>
+    <div heremaps options="mapOptions" controls="bottom-right" events="listeners"></div>
+```
+
+```js
+    $scope.listeners = {
+        click: function(){},
+        mousemove: function() {},
+        mouseleave: function() {},
+        mouseenter: function() {},
+        drag: function() {},
+        dragstart: function() {},
+        dragend: function() {},
+        mapviewchange: function() {},
+        mapviewchangestart: function() {},
+        mapviewchangeend: function() {}
+    }
 ```
 To enable map dragging, the ```draggable``` option should be equal to `true` in [options](https://github.com/dverbovyi/angular-heremaps/wiki/Options#options-overriding)
 
