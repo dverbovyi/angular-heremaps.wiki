@@ -113,7 +113,7 @@ Re-initialize map according to new sizes and refresh viewBounds
 ***
 
 #### Other available API methods
-Docs in progress. Please, currently use signatures examples https://github.com/dverbovyi/angular-heremaps/blob/master/src/heremaps.directive.js#L165 or ask any questions
+Docs in progress. Please, currently use signatures examples https://github.com/dverbovyi/angular-heremaps/blob/master/src/heremaps.directive.js#L185 or ask any questions
 
 - calculateRoute
 - addRouteToMap
